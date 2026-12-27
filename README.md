@@ -28,18 +28,13 @@ Cada professor acessa os registros da própria conta. Salve as alterações ante
 - **Turmas e notas:** cadastre alunos, registre até seis avaliações por aluno, defina pesos e consulte a média ponderada.
 - **Seu jeito de trabalhar:** cinco temas, cartões recolhíveis, dicas, texto ampliado, alto contraste e controle das animações.
 
-## Última atualização · 03/11/2026 · Versão 1.0
+## Última atualização · 27/12/2026 · Versão 1.2
 
-- Apresentação atualizada para a versão 1.0, com orientações para o uso cotidiano de turmas e alunos.
-- Cabeçalhos com logo, dados automáticos e tabela; imagens e fórmulas nas questões.
-- Até quatro cadernos fixos com gabaritos correspondentes e download em PDF ou Word.
-- Limpeza de arquivos sem uso e organização das verificações internas de manutenção.
+- Agora o projeto continua funcionando mesmo quando não há uso do banco de dados por mais de 7 dias, com o keep-alive.yml
 
 ## Próximas melhorias
 
-- Mais liberdade para editar cabeçalhos, tabelas e blocos da avaliação.
 - Desfazer e refazer alterações.
-- Boletins e formas mais completas de acompanhar o desempenho.
 - Melhorias de acessibilidade e compatibilidade a partir das experiências dos professores.
 
 ## Sobre o projeto
